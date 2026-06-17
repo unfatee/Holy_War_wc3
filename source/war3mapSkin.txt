@@ -1,0 +1,19 @@
+[FrameDef]
+LOADING_LOADING=Для обратной связи и предложений по карте писать в Discord: soakingfawk
+LOADING_PRESS_A_KEY=
+LOADING_WAITING_FOR_PLAYERS=
+UPKEEP_NONE=|CFF18E7ECHoly war|CFF12D8D9 Anniversary 
+UPKEEP_HIGH=|CFF18E7ECH|CFF12D8D9o|CFF0CC8C5ly War
+UPKEEP_LOW=|CFF18E7ECH|CFF12D8D9o|CFF0CC8C5ly War
+COLON_GOLD_INCOME_RATE=|CFF18E7ECH|CFF12D8D9o|CFF0CC8C5ly War
+RESOURCE_UBERTIP_UPKEEP=by iXeddin, rulerofiron99, SoakingFawk
+RESOURCE_UBERTIP_UPKEEP_INFO= |CFFFF0000wc3|CFFE80000Fury
+LUMBER=Minutes
+COLON_LUMBER=Minutes:
+RESOURCE_UBERTIP_LUMBER=Game-Time
+
+[CustomSkin]
+InfoPanelIconArmorDivine=UI\Widgets\Console\Human\infocard-armor-divine.blp
+AllianceLumber=ReplaceableTextures\CommandButtons\HG.blp
+AllianceLumberDisabled=ReplaceableTextures\CommandButtons\HG.blp
+LumberIcon=ReplaceableTextures\CommandButtons\HG.blp

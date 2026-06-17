@@ -1,0 +1,14 @@
+{
+  "name": "holy-war-map",
+  "version": "3.72.3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0",
+    "war3-model": "^4.0.1"
+  }
+}

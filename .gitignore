@@ -1,0 +1,9 @@
+node_modules/
+build/
+tmp/
+temp/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
